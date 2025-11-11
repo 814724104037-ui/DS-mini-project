@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Factory Job Scheduling</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">Smart Factory Scheduler</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#simulation">Simulation</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Job Scheduling in Smart Factories</h1>
+      <p>Optimizing job allocation for efficiency and productivity using intelligent scheduling.</p>
+      <a href="#simulation" class="btn">Try the Scheduler</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About the Project</h2>
+    <p>
+      In a smart factory, multiple machines handle different tasks simultaneously. 
+      Efficient <b>job scheduling</b> ensures that high-priority and time-sensitive tasks are 
+      completed first, improving overall throughput and productivity. 
+      This mini project simulates job scheduling using simple priority-based logic.
+    </p>
+  </section>
+
+  <!-- Simulation Section -->
+  <section id="simulation" class="simulation">
+    <h2>Job Scheduler Simulation</h2>
+    <form id="jobForm">
+      <label for="jobName">Job Name:</label>
+      <input type="text" id="jobName" placeholder="Enter Job Name" required />
+
+      <label for="priority">Priority (1 = Highest):</label>
+      <input type="number" id="priority" min="1" placeholder="Enter Priority" required />
+
+      <label for="duration">Duration (in hrs):</label>
+      <input type="number" id="duration" min="1" placeholder="Enter Duration" required />
+
+      <button type="button" id="addJobBtn">Add Job</button>
+    </form>
+
+    <div class="buttons">
+      <button id="runSchedulerBtn">Run Scheduler</button>
+      <button id="resetBtn" class="reset">Reset</button>
+    </div>
+
+    <div class="job-list">
+      <h3>Job Queue</h3>
+      <div id="jobQueue">No jobs added yet.</div>
+    </div>
+
+    <div class="result-section">
+      <h3>Execution Order</h3>
+      <div id="executionOrder">No jobs scheduled yet.</div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>
+      Project by: <b>Your Name</b><br />
+      Department of Computer Science<br />
+      © 2025 Smart Factory Scheduling System
+    </p>
+  </section>
+
+  <footer>
+    <p>Designed with 💜 using HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

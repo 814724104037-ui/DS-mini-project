@@ -1,0 +1,136 @@
+/* ===== Pastel Theme Styling ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #fff7f8, #eafaf1);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  background: #dfe7fd;
+  padding: 30px 10px;
+  border-bottom: 4px solid #cddafd;
+}
+
+header h1 {
+  color: #54426b;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+h2 {
+  color: #5b4b8a;
+  border-bottom: 2px solid #e0d4f7;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  line-height: 1.6;
+  color: #444;
+}
+
+.scheduler {
+  margin-top: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: 600;
+  color: #555;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #bde0fe;
+  box-shadow: 0 0 4px #bde0fe;
+}
+
+button {
+  background: linear-gradient(90deg, #caffbf, #9bf6ff);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #b8f7d4, #8ae4f0);
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.heap-display {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  min-height: 80px;
+  margin-top: 15px;
+}
+
+.job {
+  background: #ffd6e0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  font-weight: 600;
+  color: #333;
+}
+
+.output {
+  background-color: #fff9e6;
+  border-radius: 10px;
+  text-align: center;
+  padding: 15px;
+  margin-top: 25px;
+  font-size: 1.1rem;
+}
+
+footer {
+  text-align: center;
+  background: #dfe7fd;
+  padding: 15px;
+  font-size: 14px;
+  color: #555;
+  margin-top: 40px;
+}
